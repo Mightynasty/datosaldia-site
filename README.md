@@ -16,7 +16,14 @@ flowchart LR
   V[Visitor] -->|DNS lookup| NC[Namecheap BasicDNS]
   NC -->|A / AAAA records| GP[GitHub Pages]
   GP -->|HTTPS| V
+  V -->|page view, contact click| GC[GoatCounter, no cookies]
   V -->|hello@datosaldia.com| NCF[Namecheap email forwarding] --> IN[Owner inbox]
 ```
+
+## Statistics
+
+Visits and clicks on the contact button are counted by GoatCounter, without cookies.
+The build script adds the tag, so it survives a new export from the canvas.
+To leave your own browser out, open `https://datosaldia.com/#toggle-goatcounter` once and reload.
 
 Contact: hello@datosaldia.com
